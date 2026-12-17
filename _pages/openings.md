@@ -14,7 +14,7 @@ We acknowledge that maintaining an __inclusive environment__ requires ongoing an
 
 #### PhD students
 
-We expect no opening Fall 2027 and We will update on this if anything changes. 
+We expect __no opening__ Fall 2027 and we will update on this if anything changes. 
 
 To apply, interested candidates should submit an application to Arizona State University via [https://webapp4.asu.edu/dgsadmissions/](https://webapp4.asu.edu/dgsadmissions/), specifying their interest in working with Dr. Sun. Additionally, they should send an email titled "Prospective Ph.D. Student" to jiefeng.sun@asu.edu, attaching their CV and a cover letter before submitting their application.
 
