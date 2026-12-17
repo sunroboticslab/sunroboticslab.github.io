@@ -39,6 +39,17 @@ Dynamics of physical systems, models of mechanical, electrical and electromechan
 - Fall 2026 
 
 
+----------------
+#### Undergrad research
+Every year, we have 2-3 students participated in FURI/MORE/SURI programs. 
+<div class="row mt-2">
+    <div class="col-sm mt-3 mt-md-0 text-center">
+        {% include figure.html path="assets/img/education/FURI_MORE.jpg" title="Open Door 2025" class="img-fluid rounded z-depth-1" width="600" %}
+    </div>
+</div>
+
+
+
 ----------
 #### Outreach and K-12 Education
 
